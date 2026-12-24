@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://oruxrkrq5pw2"]
+
+[ext_resource type="PackedScene" uid="uid://dlhyeldd4vjsl" path="res://Escenas/Jugador.tscn" id="1_7ucbv"]
+[ext_resource type="Texture2D" uid="uid://ps1lfqv03f8b" path="res://Texturas/WhatsApp Image 2026-12-24 at 11.59.12 AM.png" id="1_x77hp"]
+[ext_resource type="Texture2D" uid="uid://cpoytydjqb3w4" path="res://Texturas/WhatsApp Image 2026-12-24 at 11.59.13 AM.png" id="2_8jtcb"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_kybq2"]
+albedo_texture = ExtResource("1_x77hp")
+uv1_triplanar = true
+texture_filter = 0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_i4mqh"]
+albedo_texture = ExtResource("2_8jtcb")
+uv1_triplanar = true
+texture_filter = 0
+
+[node name="Prueba" type="Node3D" unique_id=170465265]
+
+[node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=752061555]
+material_override = SubResource("StandardMaterial3D_kybq2")
+use_collision = true
+size = Vector3(20, 0.2, 20)
+
+[node name="CSGBox3D2" type="CSGBox3D" parent="." unique_id=1225053579]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, -10)
+material_override = SubResource("StandardMaterial3D_i4mqh")
+use_collision = true
+size = Vector3(20, 4, 0.3)
+
+[node name="CSGBox3D3" type="CSGBox3D" parent="." unique_id=195871218]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 10)
+use_collision = true
+size = Vector3(20, 4, 0.3)
+
+[node name="CSGBox3D4" type="CSGBox3D" parent="." unique_id=1104346948]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -10, 2, 0)
+use_collision = true
+size = Vector3(20, 4, 0.3)
+
+[node name="CSGBox3D5" type="CSGBox3D" parent="." unique_id=518504820]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 10, 2, 0)
+use_collision = true
+size = Vector3(20, 4, 0.3)
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1883215739]
+transform = Transform3D(1, 0, 0, 0, 0.70710677, 0.70710677, 0, -0.70710677, 0.70710677, 0, 0, 0)
+
+[node name="Jugador" parent="." unique_id=960166642 instance=ExtResource("1_7ucbv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)

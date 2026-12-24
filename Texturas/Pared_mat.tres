@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://deq5okf6k4mu1"]
+
+[ext_resource type="Texture2D" uid="uid://cpoytydjqb3w4" path="res://Texturas/WhatsApp Image 2026-12-24 at 11.59.13 AM.png" id="1_6yueo"]
+
+[resource]
+albedo_texture = ExtResource("1_6yueo")
+uv1_triplanar = true
+texture_filter = 0
